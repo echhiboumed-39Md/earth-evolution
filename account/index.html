@@ -20,13 +20,13 @@
     <!-- signed out -->
     <section id="login" class="card" hidden>
       <h1>Sign in</h1>
-      <p class="muted">Use the same email and password (or Google account) as in the Earth Evolution app.</p>
+      <p class="muted">Use the same email and password as in the Earth Evolution app.</p>
       <form id="form">
         <label>Email<input id="email" type="email" autocomplete="email" required /></label>
         <label>Password<input id="pw" type="password" autocomplete="current-password" required minlength="6" /></label>
         <button class="primary" type="submit"><i data-ico="lock" data-size="18"></i>Sign in</button>
       </form>
-      <button id="google" class="ghost">Continue with Google</button>
+      <button id="google" class="ghost" hidden>Continue with Google</button><!-- Google sign-in is not enabled in Firebase (the app uses email + password) -->
       <button id="reset" class="link">Forgot your password?</button>
       <p class="muted small">No account yet? Create it for free in the Earth Evolution app (Account → Create an account).</p>
     </section>
