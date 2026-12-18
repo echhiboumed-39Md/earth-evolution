@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Earth Evolution · My account</title>
+  <link rel="icon" href="./icon-D9h2Mzij.png" />
+  <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+  <script type="module" crossorigin src="./index-STFEVm3l.js"></script>
+  <link rel="stylesheet" crossorigin href="./index-CvDN93MW.css">
+</head>
+<body>
+  <header class="top">
+    <img src="./icon-D9h2Mzij.png" alt="" width="40" height="40" />
+    <div><b>Earth Evolution</b><span>My account</span></div>
+    <button id="out" class="ghost small" hidden><i data-ico="out" data-size="16"></i>Sign out</button>
+  </header>
+
+  <main>
+    <!-- signed out -->
+    <section id="login" class="card" hidden>
+      <h1>Sign in</h1>
+      <p class="muted">Use the same email and password (or Google account) as in the Earth Evolution app.</p>
+      <form id="form">
+        <label>Email<input id="email" type="email" autocomplete="email" required /></label>
+        <label>Password<input id="pw" type="password" autocomplete="current-password" required minlength="6" /></label>
+        <button class="primary" type="submit"><i data-ico="lock" data-size="18"></i>Sign in</button>
+      </form>
+      <button id="google" class="ghost">Continue with Google</button>
+      <button id="reset" class="link">Forgot your password?</button>
+      <p class="muted small">No account yet? Create it for free in the Earth Evolution app (Account → Create an account).</p>
+    </section>
+
+    <!-- signed in -->
+    <section id="acct" hidden>
+      <div class="card status">
+        <div class="who"><i data-ico="user" data-size="22" class="avatar"></i><div><b id="name"></b><span id="mail" class="muted"></span></div></div>
+        <div class="grid2">
+          <div class="stat plan-stat" id="planStat"><span class="muted small"><i data-ico="crown" data-size="16"></i>Plan</span><b id="plan">…</b><span id="until" class="muted small"></span></div>
+          <div class="stat tok"><span class="muted small"><i data-ico="coin" data-size="16"></i>Tokens</span><b id="coins">…</b><span class="muted small">1 PRO use = 10 tokens</span></div>
+        </div>
+        <button id="manage" class="ghost" hidden><i data-ico="settings" data-size="18"></i>Manage or cancel my membership</button>
+      </div>
+
+      <div class="card glow" id="buyPro">
+        <h2><i data-ico="crown" data-size="22" class="h-ico pro"></i>PRO membership</h2>
+        <p class="muted">Every PRO tool, unlimited, without spending tokens.</p>
+        <ul class="perks" id="perks"></ul>
+        <div class="plans" id="plans"></div>
+      </div>
+
+      <div class="card">
+        <h2><i data-ico="coin" data-size="22" class="h-ico gold"></i>Token packs</h2>
+        <p class="muted">One-time purchase, added to your account at once. Tokens never expire.</p>
+        <div class="packs" id="packs"></div>
+      </div>
+      <p class="muted small center trust"><i data-ico="shield" data-size="16"></i>Secure payment. Changes appear in the app automatically (same account). Payments are processed by Paddle.com, our reseller and Merchant of Record.</p>
+    </section>
+
+    <p id="msg" class="msg" hidden></p>
+  </main>
+  <footer class="muted small"><a href="https://echhiboumed-39md.github.io/earth-evolution/privacy.html">Privacy policy</a></footer>
+</body>
+</html>
